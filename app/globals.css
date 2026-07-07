@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bgo-background: #020617;
+  --bgo-foreground: #f8fafc;
+  --bgo-accent: #fbbf24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bgo-background);
+  color: var(--bgo-foreground);
+}
